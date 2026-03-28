@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>CSS Example</title>
+<style>
+body {
+  font-family: Georgia, serif;
+  background: #eee;
+  padding: 40px;
+}
+
+
+.label {
+  display: inline-block;
+  width: 200px;
+  font-weight: bold;
+}
+
+.link-box {
+  display: inline-block;
+  padding: 15px 40px;
+  border: 3px solid green;
+  color: black;
+  text-decoration: none;
+  font-size: 22px;
+  margin-right: 50px;
+}
+
+
+.link-box:hover {
+  background: green;
+  color: white;
+}
+
+
+.list-box {
+  background: yellow;
+  padding: 20px;
+  margin-top: 30px;
+  width: 80%;
+}
+
+.list-box ul {
+  list-style-type: square;
+  color: orange;
+}
+
+.list-box li {
+  color: black;
+  font-size: 20px;
+}
+.list-box li::marker {
+  color: orange;  
+}
+
+
+
+.heading-container {
+  position: relative;
+  margin-top: 60px;
+}
+
+.bg-image {
+  position: absolute;
+  width: 120px;
+  height: 120px;
+  background: url('https://www.transparenttextures.com/patterns/asfalt-light.png');
+  background-color: rgba(255, 166, 0, 0.631);
+  z-index: -1;
+}
+
+.heading-text {
+  font-size: 36px;
+  font-weight: bold;
+}
+
+.description {
+  margin-top: 10px;
+  font-size: 18px;
+}
+</style>
+</head>
+
+<body>
+
+<div>
+  <span class="label">Before hover</span>
+  <span class="label">After Hover</span>
+</div>
+
+<div style="margin-top: 10px;">
+  <a href="#" class="link-box">This is a link</a>
+  <a href="#" class="link-box" style="background: green; color: white;">This is a link</a>
+</div>
+
+<div class="list-box">
+  <ul >
+    <li>Coffee</li>
+    <li>Tea</li>
+    <li>Coca Cola</li>
+  </ul>
+</div>
+
+<div class="heading-container">
+  <div class="bg-image"></div>
+  <div class="heading-text">This is a heading</div>
+  <div class="description">
+    Because the image has a z-index of -1, it will be placed behind the text.
+  </div>
+</div>
+
+</body>
+</html>
